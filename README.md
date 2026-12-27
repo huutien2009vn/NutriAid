@@ -1,21 +1,44 @@
 # NutriAid
 
+Trợ lý dinh dưỡng cá nhân sử dụng AI, được giới thiệu trong hồ sơ dự án **Vietnam AI Contest 2025**.
+
 ## Giới thiệu
 
-NutriAid là dự án được ghi nhận trong repository này với thông tin **Vietnam AI Contest 2025**. Repository hiện chưa cung cấp thêm mô tả về mục tiêu, tính năng hoặc cách hoạt động của dự án.
+NutriAid hướng tới việc đơn giản hóa theo dõi sức khỏe và chế độ ăn hằng ngày. Ứng dụng hỗ trợ lựa chọn món ăn, lập kế hoạch bữa ăn và theo dõi tiến trình dựa trên thông tin và mục tiêu cá nhân.
 
-## Nội dung repository
+Thông tin dưới đây được tóm tắt từ tài liệu đề xuất dự án tháng 11/2025. Các tính năng và công nghệ phản ánh mô tả trong tài liệu, chưa được kiểm chứng từ mã nguồn trong repository này.
 
-- `README.md` — thông tin giới thiệu dự án.
+## Tính năng được mô tả
 
-Nhánh `main` hiện chưa có mã nguồn, dữ liệu hoặc hướng dẫn cài đặt. Vì vậy, chưa thể xác định công nghệ sử dụng hay các bước chạy ứng dụng từ repository này.
+- **Hồ sơ sức khỏe** — lưu thông tin cá nhân, mục tiêu, tiền sử sức khỏe và dị ứng, hỗ trợ tính BMI và BMR.
+- **Nhật ký hằng ngày** — ghi nhận thức ăn, nước uống, cân nặng, giấc ngủ, số bước, hoạt động và tâm trạng.
+- **Gợi ý công thức** — tạo công thức từ nguyên liệu nhập bằng văn bản hoặc hình ảnh, kết hợp bộ lọc như loại bữa ăn, chế độ ăn, thời gian nấu và lượng calo.
+- **Phân tích thực phẩm** — dùng AI phân tích hình ảnh để ước tính calo và các chất dinh dưỡng đa lượng.
+- **Trợ lý nấu ăn bằng giọng nói** — hướng dẫn từng bước và trả lời câu hỏi liên quan đến công thức.
+- **Lập kế hoạch bữa ăn** — lưu công thức yêu thích, xây dựng thực đơn tuần và tạo danh sách mua sắm theo nguyên liệu.
+- **Báo cáo và biểu đồ** — tổng hợp dữ liệu hằng ngày và hằng tuần, hiển thị biểu đồ và đưa ra gợi ý cá nhân hóa.
 
-## Thông tin dự án
+Các kết quả phân tích và gợi ý từ AI chỉ mang tính tham khảo. Người dùng nên tham khảo chuyên gia y tế hoặc dinh dưỡng khi cần tư vấn phù hợp với tình trạng sức khỏe.
 
-- Tên: NutriAid
-- Cuộc thi được nhắc đến: Vietnam AI Contest 2025
-- Repository: https://github.com/huutien2009vn/NutriAid
+## Công nghệ theo tài liệu đề xuất
 
-## Thông tin cần bổ sung
+- HTML, CSS và TypeScript cho giao diện và xử lý ứng dụng web.
+- Capacitor để đóng gói ứng dụng web thành ứng dụng di động và truy cập camera.
+- Google Gemini API cho các chức năng AI. Tài liệu nêu Gemini 2.5 Pro và Gemini TTS.
+- Web Speech API cho nhập liệu bằng giọng nói, Chart.js cho biểu đồ.
+- `localStorage` để lưu dữ liệu như hồ sơ, nhật ký, công thức và kế hoạch bữa ăn trên thiết bị.
 
-Mô tả mục tiêu, tính năng, công nghệ, mã nguồn, hướng dẫn cài đặt và thông tin tác giả có thể được bổ sung khi có tài liệu dự án.
+## Tình trạng repository và cài đặt
+
+Nhánh `main` hiện có README và chưa có mã nguồn ứng dụng. Vì vậy, repository này chưa cung cấp các bước cài đặt, cấu hình API hoặc chạy ứng dụng. Thông tin trong tài liệu đề xuất chưa xác nhận được tình trạng triển khai hiện tại.
+
+## Hướng phát triển được đề xuất
+
+Tài liệu đề cập khả năng kết nối thiết bị đeo, tích hợp dịch vụ y tế, mở rộng hỗ trợ dinh dưỡng, xây dựng cộng đồng và cải thiện khả năng tiếp cận.
+
+## Nhóm thực hiện
+
+- Phạm Hữu Tiến
+- Phan Thiên Bảo
+
+Theo tài liệu đề xuất, nhóm thuộc Trường THPT Chuyên Thoại Ngọc Hầu và tham gia Vietnam AI Contest 2025.
